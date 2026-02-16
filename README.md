@@ -1,4 +1,4 @@
-# AsyncPy-Crawler 🕷️
+# AsyncPy-Crawler
 
 A high-performance, asynchronous web crawler built with Python, asyncio, and aiohttp. This tool recursively maps a target domain, extracts key metadata (H1s, paragraphs, and images), and exports the results to a structured CSV report.
 
